@@ -11,8 +11,8 @@ Educator, school administrator, and full-stack builder focused on institutional 
 
 | Property | Focus | Status |
 | :--- | :--- | :--- |
-| **[The Core Schools](https://core.edu.pk)** | K–8 institutional education, governance, and acadex platform | Active |
-| **[Core Acadex](https://core.ac.pk)** | K–12 learning, entry-test preparation, and multilingual dictionary | Pre-launch |
+| **[The Core Schools](https://core.edu.pk)** | K–8 institutional education, curriculum systems, and Android app ([`pk.edu.core`](https://play.google.com/store/apps/details?id=pk.edu.core)) | Active |
+| **[Core Acadex](https://core.ac.pk)** | K–12 learning, entry-test preparation, multilingual dictionary, and Android app ([`pk.ac.core`](https://play.google.com/store/apps/details?id=pk.ac.core)) | Pre-launch |
 | **[CoreCalc](https://corecalc.app)** | Client-side calculators for e-commerce sellers, finance, and everyday math | Live |
 
 ### Core Stack
