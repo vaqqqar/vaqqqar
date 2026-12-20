@@ -1,6 +1,6 @@
 # Muhammad Waqar Aziz
 
-**Founder & Director, The Core Schools** · **Creator, Core Acadex & CoreCalc**  
+**Founder & School Director, The Core Schools** · **Creator, Core Acadex & CoreCalc**  
 Bahawalnagar, Punjab, Pakistan
 
 Educator, school administrator, and full-stack builder focused on institutional systems, client-side web utilities, and applied EdTech research.
@@ -11,7 +11,7 @@ Educator, school administrator, and full-stack builder focused on institutional 
 
 | Property | Focus | Status |
 | :--- | :--- | :--- |
-| **[The Core Schools](https://core.edu.pk)** | K–8 institutional education, governance, and edSuite platform | Active |
+| **[The Core Schools](https://core.edu.pk)** | K–8 institutional education, governance, and acadex platform | Active |
 | **[Core Acadex](https://core.ac.pk)** | K–12 learning, entry-test preparation, and multilingual dictionary | Pre-launch |
 | **[CoreCalc](https://corecalc.app)** | Client-side calculators for e-commerce sellers, finance, and everyday math | Live |
 
