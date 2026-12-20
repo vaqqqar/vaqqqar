@@ -1,16 +1,26 @@
-## Hi there 👋
+# Muhammad Waqar Aziz
 
-<!--
-**vaqqqar/vaqqqar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder & Director, The Core Schools** · **Creator, Core Acadex & CoreCalc**  
+Bahawalnagar, Punjab, Pakistan
 
-Here are some ideas to get you started:
+Educator, school administrator, and full-stack builder focused on institutional systems, client-side web utilities, and applied EdTech research.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Active Ecosystem
+
+| Property | Focus | Status |
+| :--- | :--- | :--- |
+| **[The Core Schools](https://core.edu.pk)** | K–8 institutional education, governance, and edSuite platform | Active |
+| **[Core Acadex](https://core.ac.pk)** | K–12 learning, entry-test preparation, and multilingual dictionary | Pre-launch |
+| **[CoreCalc](https://corecalc.app)** | Client-side calculators for e-commerce sellers, finance, and everyday math | Live |
+
+### Core Stack
+
+- **Frontend & Mobile:** React, TypeScript, Vite, Tailwind CSS, Capacitor
+- **Edge & Backend:** Cloudflare (Pages, Workers, D1, R2), Firebase
+- **Operations & Research:** ORCID, Obsidian research logs, structured assessment pipelines
+
+---
+
+*Production application, Android, and institutional repositories remain private.*
